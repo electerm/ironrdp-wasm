@@ -9,8 +9,6 @@ WebAssembly build of [IronRDP](https://github.com/Devolutions/IronRDP) for brows
 
 </div>
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## Features
 
 - **RDP Connection** - Connect to RDP servers directly from the browser
