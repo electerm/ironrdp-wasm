@@ -9,8 +9,6 @@
 
 </div>
 
-[Electerm 文档](https://docs.electerm.org)
-
 ## 功能特性
 
 - **RDP 连接** - 从浏览器直接连接 RDP 服务器
