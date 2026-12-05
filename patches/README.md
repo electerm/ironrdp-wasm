@@ -10,6 +10,8 @@ copy under `.build/` (also gitignored) whose manifest points at that checkout.
 Tracked files are never rewritten, so an interrupted build leaves nothing to
 clean up.
 
+[Electerm documentation](https://docs.electerm.org)
+
 ## ironrdp-web-session-responsiveness.patch
 
 Target: `crates/ironrdp-web/src/session.rs`
